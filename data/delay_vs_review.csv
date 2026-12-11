@@ -1,0 +1,6 @@
+delay_bucket,orders,pct_orders,revenue,avg_review_score,pct_1_star,pct_5_star,avg_delay_days
+On time / early,89443,93.34,12155377.9,4.29,6.62,62.26,-13.51
+1-3 days late,1852,1.93,248584.17,3.291,25.11,33.15,1.83
+4-7 days late,1748,1.82,269934.76,2.105,58.58,14.13,5.52
+8-14 days late,1446,1.51,225171.84,1.671,70.61,6.85,10.59
+15+ days late,1335,1.39,209675.78,1.723,69.06,7.19,29.04
